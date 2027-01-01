@@ -13,7 +13,7 @@ terraform {
     }
     aws = {
       source  = "hashicorp/aws"
-      version = "6.71.0"
+      version = "6.75.0"
     }
   }
 
